@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="this is an ecommerce project for making anis express"
+    />
+    <title>Ecommerce project</title>
+
+    <!-- font awesome cdn  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+      integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- navbar starts here  -->
+    <i class="fas fa-bars fa-2x" id="menu-icon"></i>
+    <nav id="menu" class="hidden">
+      <ul class="nav-upper flex-space-around">
+        <li class="nav__list">
+          <a href="index.html" class="nav__link">Home</a>
+        </li>
+        <li class="nav__list">
+          <a href="register.html" class="nav__link">Register</a>
+        </li>
+        <li class="nav__list">
+          <a href="login.html" class="nav__link">Login</a>
+        </li>
+        <li class="nav__list">
+          <a href="/index.html" class="nav__link">Logout</a>
+        </li>
+        <li class="nav__list">
+          <a href="contact.html" class="nav__link">Contact</a>
+        </li>
+        <li class="nav__list">
+          <a href="profile.html" class="nav__link">
+            <img
+              class="profile-icon"
+              src="./images/profile1.png"
+              alt="profile icon"
+            />
+          </a>
+        </li>
+      </ul>
+
+      <ul class="nav-lower flex-space-around">
+        <li class="nav__list">
+          <a href="/index.html" class="nav__brand nav__link">Anis Express</a>
+        </li>
+        <li class="nav__list">
+          <a href="/cart.html" class="nav__link">
+            <span><i class="fa-solid fa-cart-shopping"></i> </span>
+            Cart 2 products - $124.40
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <!-- navbar ends here  -->
+
+    <main class="flex-center">
+      <div class="main-content">
+        <section class="product-details flex-center">
+          <div class="product__details-left flex-center">
+            <img src="./images/earphone1.png" alt="product1" />
+          </div>
+          <div class="product__details-right">
+            <h3 class="product__name">A pair of headphones</h3>
+            <p>
+              <span class="dot green"></span>
+              <span class="dot black"></span>
+              <span class="dot red"></span>
+            </p>
+            <p class="product__description">
+              <strong>Description: </strong>
+             Experience exceptional sound quality and comfort with these premium headphones.
+              Crafted for both music lovers and professionals, they deliver deep bass, clear highs, 
+              and immersive audio, making them perfect for any occasion. Whether you're enjoying your favorite tunes,
+              watching a movie, 
+             or tuning into a podcast, these headphones offer crystal-clear sound without compromise.
+            </p>
+            <p class="product__description">
+        The soft, cushioned ear cups provide a snug fit for long listening sessions,
+         while the adjustable headband ensures a perfect fit for all users. Built with durability in mind,
+         these headphones are designed to withstand daily use while maintaining superior audio performance.
+            </p>
+            <p class="product__description">
+          Enjoy the freedom of wireless Bluetooth connectivity, 
+          giving you the flexibility to move around without being tethered to your device. With a built-in microphone, 
+          you can take calls hands-free and use voice commands effortlessly
+            </p>
+            <h4 class="product__category">Category: Headphone</h4>
+            <h4 class="product__price">Price:  $189.99</h4>
+            <p class="product__rating">Rating: 4.5/5</p>
+            <button class="btn product__button">Add To Cart</button>
+            <button class="btn product__button">Back To Shopping</button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- footer starts here  -->
+    <footer class="footer flex-space-around">
+      <div class="flex-space-around">
+        <label for="subscribe">Subscribe to Newsletter: </label>
+        <input
+          type="email"
+          id="subscribe"
+          name="subscribe"
+          class="footer__input"
+          placeholder="Your Email Address"
+        />
+        <button class="btn btn-subscribe">subscribe</button>
+      </div>
+    
+    </footer>
+    <!-- footer ends here  -->
+    <script src="./scripts/index.js"></script>
+  </body>
+</html>
